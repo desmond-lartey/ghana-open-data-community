@@ -40,16 +40,26 @@ Besides the coloured statistics, the map can show the places themselves: clinics
 
 Only named places that Overture is reasonably confident about are drawn, so the map shows fewer places than the district counts, which include every open place.
 
-## Buildings: OpenStreetMap and the Global Building Atlas
+## Buildings: four open sources side by side
 
-The explorer compares two open sources of building footprints, kept apart so you can see where they agree and where one is missing buildings:
+The explorer compares four open sources of building footprints. They are kept apart, never merged, so you can see where they agree, where one is missing buildings, and what each knows about a building:
 
-- **OpenStreetMap**: buildings mapped by people, with their type, number of levels, name and height where someone recorded them.
-- **Global Building Atlas**: buildings detected from satellite imagery by the Technical University of Munich, merged with Google's, Microsoft's and OpenStreetMap's footprints, each with an estimated height.
+| Source | Who | What it adds |
+|---|---|---|
+| **OpenStreetMap** | Mapped by people | Type, levels, name, construction date, material and roof where someone recorded them |
+| **Global Building Atlas** | Technical University of Munich | A height for every building, with its uncertainty, and where the footprint came from |
+| **OpenBuildingMap** | GFZ Potsdam | Occupancy (residential, commercial, education...), storeys and floorspace |
+| **GHS-OBAT** | Joint Research Centre | Construction period (before 1980 to 2010-2020), residential or not, height and compactness |
 
-Choose an indicator from the *Buildings* group: counts and footprint area per district, average heights, and **OpenStreetMap completeness**, the number of OpenStreetMap buildings for every hundred in the Atlas. Low values show where mapping is missing.
+Choose an indicator from the *Buildings* groups: counts, footprint area, heights and storeys per district, **OpenStreetMap completeness** (OpenStreetMap buildings for every hundred in the Atlas), the share of buildings **built in each period**, the share that is **residential**, and the mix of **occupancy types**.
 
-Zoom in to street level and the footprints themselves appear. In **Layers › Buildings** you can show one source or both, and colour them by source or by height. Hover over a building, or tap it on a phone, for its attributes and where its footprint came from. Only the part of the map you are looking at is loaded, so it stays quick on a phone.
+Zoom in to street level and the footprints themselves appear. In **Layers › Buildings** you can switch each source on or off and colour them by source, height, construction period, use or occupancy. Hover over a building, or tap it on a phone, for everything its source knows about it. Only the part of the map you are looking at is loaded, and only for the sources switched on, so it stays quick on a phone.
+
+### 3D
+
+Click **3D** in the map's tool column, or **View in 3D** in the Layers panel, to see the buildings rise to their heights. Drag to move; right-drag, or use two fingers, to tilt and turn; click a building for its details. **Back to the 2D map** returns to where you were.
+
+The construction period is an estimate from satellite records of when each place was first built up; its accuracy is about 40 % for buildings before 1980 and over 65 % after. Most buildings in OpenBuildingMap have no known occupancy.
 
 !!! note "Read with care"
     Open map data is uneven: some districts are mapped in more detail than others, and listings of places depend on what partners have collected. A high count can mean more activity, or simply better mapping. The figures are a starting point for analysis, not official statistics.
