@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://desmond-lartey.github.io/ghana-open-data-plugin/community/schema.json",
+  "$id": "https://community.ghanaopendata.com/community/schema.json",
   "title": "Ghana Open Data community dataset",
   "type": "object",
   "required": ["id", "item_type", "title", "creators", "licence"],
