@@ -40,6 +40,17 @@ Besides the coloured statistics, the map can show the places themselves: clinics
 
 Only named places that Overture is reasonably confident about are drawn, so the map shows fewer places than the district counts, which include every open place.
 
+## Buildings: OpenStreetMap and the Global Building Atlas
+
+The explorer compares two open sources of building footprints, kept apart so you can see where they agree and where one is missing buildings:
+
+- **OpenStreetMap**: buildings mapped by people, with their type, number of levels, name and height where someone recorded them.
+- **Global Building Atlas**: buildings detected from satellite imagery by the Technical University of Munich, merged with Google's, Microsoft's and OpenStreetMap's footprints, each with an estimated height.
+
+Choose an indicator from the *Buildings* group: counts and footprint area per district, average heights, and **OpenStreetMap completeness**, the number of OpenStreetMap buildings for every hundred in the Atlas. Low values show where mapping is missing.
+
+Zoom in to street level and the footprints themselves appear. In **Layers › Buildings** you can show one source or both, and colour them by source or by height. Hover over a building, or tap it on a phone, for its attributes and where its footprint came from. Only the part of the map you are looking at is loaded, so it stays quick on a phone.
+
 !!! note "Read with care"
     Open map data is uneven: some districts are mapped in more detail than others, and listings of places depend on what partners have collected. A high count can mean more activity, or simply better mapping. The figures are a starting point for analysis, not official statistics.
 
