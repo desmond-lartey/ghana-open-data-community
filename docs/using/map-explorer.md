@@ -57,7 +57,7 @@ Zoom in to street level and the footprints themselves appear. In **Layers › Bu
 
 ### 3D
 
-Click **3D** in the map's tool column, or **View in 3D** in the Layers panel, to see the buildings rise to their heights. Drag to move; right-drag, or use two fingers, to tilt and turn; click a building for its details. **Back to the 2D map** returns to where you were.
+Click **3D** in the map's tool column (under the Layers button) to see the buildings rise to their heights. Drag to move; right-drag, or use two fingers, to tilt and turn; click a building for its details. **Back to the 2D map** returns to where you were.
 
 The construction period is an estimate from satellite records of when each place was first built up; its accuracy is about 40 % for buildings before 1980 and over 65 % after. Most buildings in OpenBuildingMap have no known occupancy.
 
