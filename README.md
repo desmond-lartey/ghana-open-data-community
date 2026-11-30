@@ -12,6 +12,10 @@ Find it, map and analyse</p>
   <a href="https://github.com/desmond-lartey/ghana-open-data-plugin/issues/new/choose">Feedback</a>
 </p>
 
+<p align="center">
+  <a href="https://www.ghanaopendata.com/usage.html"><img src="https://www.ghanaopendata.com/api/badge?page=plugin" alt="Visitors"></a>
+</p>
+
 ![The Ghana Open Data portal](docs/assets/screenshots/portal-home.png)
 
 This is the public home of **Ghana Open Data**: its documentation, its community catalogue of shared datasets, and the place to give feedback. The portal and its GIS workspace are developed in a separate repository; this one is updated from it automatically.

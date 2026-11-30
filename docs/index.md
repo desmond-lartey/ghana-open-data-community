@@ -6,6 +6,8 @@ comments: false
 
 **Open statistics, boundaries, satellite data and community datasets for Ghana, to find, map, analyse and cite.**
 
+[![Visitors](https://www.ghanaopendata.com/api/badge?page=docs)](https://www.ghanaopendata.com/usage.html)
+
 Ghana Open Data is a free portal for students, researchers, journalists, public servants and citizens. Browse national and regional statistics, map Ghana's regions and districts in a GIS workspace that runs in your browser, draw satellite layers with Earth Engine, query data with SQL, and share datasets of your own with the community.
 
 [Open the portal](https://www.ghanaopendata.com){ .md-button .md-button--primary }
