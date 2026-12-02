@@ -1,5 +1,11 @@
 # Changelog
 
+## December 2026
+
+- **HDX data, charted**: Ghana's datasets on the Humanitarian Data Exchange are read every week and drawn on their own pages: conflict events by month, World Bank indicators by year, food prices and more, with the values as a table, the original rows and CSV of what you see. Their series are also in Statistics, under "From datasets".
+- **Rescued from data.gov.gh**: the datasets of Ghana's first government open data portal (Ghana Open Data Initiative, 2012), which is no longer maintained, are kept here with their files, credit to their publishers and charts of their tables.
+- **Links to other sites** (sources, repositories, partners) open in a new tab.
+
 ## November 2026
 
 - **Buildings**: footprints from OpenStreetMap, the Global Building Atlas, OpenBuildingMap and GHS-OBAT side by side on the Map explorer, with every attribute each source has (height, storeys, occupancy, construction period, use...), a 3D view, and per-district figures.
