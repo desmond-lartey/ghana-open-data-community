@@ -5,6 +5,10 @@
 - **HDX data, charted**: Ghana's datasets on the Humanitarian Data Exchange are read every week and drawn on their own pages: conflict events by month, World Bank indicators by year, food prices and more, with the values as a table, the original rows and CSV of what you see. Their series are also in Statistics, under "From datasets".
 - **Rescued from data.gov.gh**: the datasets of Ghana's first government open data portal (Ghana Open Data Initiative, 2012), which is no longer maintained, are kept here with their files, credit to their publishers and charts of their tables.
 - **Links to other sites** (sources, repositories, partners) open in a new tab.
+- **Climate**: a new page with Ghana's rainfall, temperature, humidity, wind and more from weather stations (GHCN-Daily, GSOD) and gauge-based records (CPC, GPCC, CHIRPS, CRU TS) side by side, daily, monthly or yearly, for Ghana, each region, the main river basins and each station, with how the sources agree, a month-by-year heatmap, anomalies, climate stripes and distributions. Updated every month.
+- **River basins and rivers**: HydroSHEDS basins (levels 4 to 12) and rivers on the Map explorer, under "More layers", and in the GIS workspace.
+- **Rescued maps**: shapefiles and KML rescued from data.gov.gh show in a small map on their dataset page, on the Map explorer and in the GIS workspace.
+- **Downloads** of files kept elsewhere (rescued copies, partners' files) now count in the usage figures.
 
 ## November 2026
 
