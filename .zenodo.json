@@ -2,13 +2,45 @@
   "title": "Ghana Open Data: An Open-Source Multimodal Data Infrastructure with Automated ETL, In-Browser SQL, and Cloud-Native Analytics",
   "upload_type": "software",
   "description": "Ghana Open Data is a catalogue and portal for open data about Ghana. It brings together national and international indicators, datasets rescued from web archives, and Near-real-time data registries. Pipelines refresh the data automatically, and every dataset can be charted, mapped, queried with SQL and downloaded. Live portal: https://www.ghanaopendata.com",
-  "creators": [{"name": "Lartey, Desmond"}],
+  "creators": [
+    {
+      "name": "Lartey, Desmond",
+      "orcid": "0009-0008-8855-6391"
+    }
+  ],
   "license": "mit",
   "access_right": "open",
-  "keywords": ["Ghana", "open data", "data catalogue", "data rescue", "climate", "rainfall", "FAIR", "ETL", "data pipelines", "data portal", "data infrastructure", "data analytics", "SQL", "cloud-native"],
+  "keywords": [
+    "Ghana",
+    "open data",
+    "data catalogue",
+    "data rescue",
+    "climate",
+    "rainfall",
+    "FAIR",
+    "ETL",
+    "data pipelines",
+    "data portal",
+    "data infrastructure",
+    "data analytics",
+    "SQL",
+    "cloud-native"
+  ],
   "related_identifiers": [
-    {"relation": "isSupplementTo", "identifier": "https://www.ghanaopendata.com", "scheme": "url"},
-    {"relation": "isSupplementTo", "identifier": "https://github.com/desmond-lartey/ghana-open-data-plugin", "scheme": "url"},
-    {"relation": "isDocumentedBy", "identifier": "https://community.ghanaopendata.com", "scheme": "url"}
+    {
+      "relation": "isSupplementTo",
+      "identifier": "https://www.ghanaopendata.com",
+      "scheme": "url"
+    },
+    {
+      "relation": "isSupplementTo",
+      "identifier": "https://github.com/desmond-lartey/ghana-open-data-plugin",
+      "scheme": "url"
+    },
+    {
+      "relation": "isDocumentedBy",
+      "identifier": "https://community.ghanaopendata.com",
+      "scheme": "url"
+    }
   ]
 }
