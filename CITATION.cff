@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: If you use this portal or its data, please cite it.
+"title": "Ghana Open Data: An Open-Source Multimodal Data Infrastructure with Automated ETL, In-Browser SQL, and Cloud-Native Analytics"
+type: software
+authors:
+  - family-names: Lartey
+    given-names: Desmond
+repository-code: "https://github.com/desmond-lartey/ghana-open-data-plugin"
+url: "https://www.ghanaopendata.com"
+license: mit
+"keywords": ["Ghana", "open data", "data catalogue", "data rescue", "climate", "rainfall", "FAIR", "ETL", "data pipelines", "data portal", "data infrastructure", "data analytics", "SQL", "cloud-native"]
