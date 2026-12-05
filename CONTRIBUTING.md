@@ -10,7 +10,7 @@ Please do not open pull requests that add datasets by hand: submissions go throu
 
 ## Report a problem or suggest an idea
 
-[Open an issue](https://github.com/desmond-lartey/ghana-open-data-plugin/issues/new/choose) and pick the form that fits: a problem with data, a problem with the portal, or an idea.
+[Open an issue](https://github.com/desmond-lartey/ghana-open-data-community/issues/new/choose) and pick the form that fits: a problem with data, a problem with the portal, or an idea.
 
 ## Improve the documentation
 

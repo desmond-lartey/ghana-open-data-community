@@ -9,7 +9,7 @@ Find it, map and analyse</p>
   <a href="https://www.ghanaopendata.com">Portal</a> ·
   <a href="https://community.ghanaopendata.com/">Documentation</a> ·
   <a href="https://www.ghanaopendata.com/contribute">Share data</a> ·
-  <a href="https://github.com/desmond-lartey/ghana-open-data-plugin/issues/new/choose">Feedback</a>
+  <a href="https://github.com/desmond-lartey/ghana-open-data-community/issues/new/choose">Feedback</a>
 </p>
 
 <p align="center">
@@ -38,7 +38,7 @@ This is the public home of **Ghana Open Data**: its documentation, its community
 ## Get involved
 
 - **Share a dataset**: use [Share data](https://www.ghanaopendata.com/contribute) on the portal. Approved datasets appear in [`community/datasets/`](community/datasets/) and in the [community catalogue](https://community.ghanaopendata.com/share/catalogue/).
-- **Report a problem or suggest an idea**: [open an issue](https://github.com/desmond-lartey/ghana-open-data-plugin/issues/new/choose).
+- **Report a problem or suggest an idea**: [open an issue](https://github.com/desmond-lartey/ghana-open-data-community/issues/new/choose).
 - **Improve the documentation**: see [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## How to cite

@@ -4,6 +4,6 @@ Each file in `datasets/` describes one dataset shared on the [Ghana Open Data po
 
 The fields follow [`schema.json`](schema.json): the item type, title, creators, publication date, publisher, DOI or link, licence, themes, coverage in Ghana, the period covered, formats, a description, tags, and the public files and links. Contributors' email addresses are never included.
 
-To correct an entry, [open an issue](https://github.com/desmond-lartey/ghana-open-data-plugin/issues/new/choose) rather than editing the file, so the change also reaches the portal.
+To correct an entry, [open an issue](https://github.com/desmond-lartey/ghana-open-data-community/issues/new/choose) rather than editing the file, so the change also reaches the portal.
 
 The descriptions are dedicated to the public domain (CC0). Each dataset keeps its own licence.

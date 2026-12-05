@@ -1,6 +1,6 @@
 # Ghana Open Data: the public documentation and community site.
 #
-# This repository (ghana-open-data-plugin) is published from the project's
+# This repository (ghana-open-data-community) is published from the project's
 # main repository: the docs/ folder, this file and the templates are copied
 # here on every change, so edit them there. community/datasets/ belongs to
 # this repository; it holds the datasets the review team has approved.
@@ -12,7 +12,7 @@ site_description: >-
 site_author: Ghana Open Data
 site_url: https://community.ghanaopendata.com/
 
-repo_url: https://github.com/desmond-lartey/ghana-open-data-plugin
+repo_url: https://github.com/desmond-lartey/ghana-open-data-community
 repo_name: Community & feedback
 edit_uri: ""
 
@@ -63,7 +63,7 @@ extra:
   # Discussions in this repository). Fill in repo_id and category_id from
   # https://giscus.app; until then no comment box is shown.
   giscus:
-    repo: desmond-lartey/ghana-open-data-plugin
+    repo: desmond-lartey/ghana-open-data-community
     repo_id: "R_kgDOVxRSSQ"
     category: "Q&A"
     category_id: "DIC_kwDOVxRSSc4DL5oZ"
@@ -72,7 +72,7 @@ extra:
       link: https://www.ghanaopendata.com
       name: The portal
     - icon: material/account-group
-      link: https://github.com/desmond-lartey/ghana-open-data-plugin
+      link: https://github.com/desmond-lartey/ghana-open-data-community
       name: Community & feedback
 
 hooks:

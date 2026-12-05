@@ -13,7 +13,7 @@ identifiers:
   - type: url
     value: "https://www.ghanaopendata.com"
     description: "The live portal"
-repository-code: "https://github.com/desmond-lartey/ghana-open-data-plugin"
+repository-code: "https://github.com/desmond-lartey/ghana-open-data-community"
 url: "https://www.ghanaopendata.com"
 license: MIT
 abstract: >-

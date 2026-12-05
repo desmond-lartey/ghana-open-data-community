@@ -22,4 +22,4 @@ You see the decision and the team's note under **Your submissions** on the Share
 
 ## Corrections and withdrawals
 
-To correct or withdraw a published dataset, open an issue on the [community page](https://github.com/desmond-lartey/ghana-open-data-plugin/issues) or contact us through the portal.
+To correct or withdraw a published dataset, open an issue on the [community page](https://github.com/desmond-lartey/ghana-open-data-community/issues) or contact us through the portal.

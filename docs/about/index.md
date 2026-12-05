@@ -23,5 +23,5 @@ Ghana Open Data is not run by the Government of Ghana or the Ghana Statistical S
 ## Getting involved
 
 - [Share data](../share/index.md) on the portal.
-- Report a problem or suggest an improvement on the [community page](https://github.com/desmond-lartey/ghana-open-data-plugin/issues).
+- Report a problem or suggest an improvement on the [community page](https://github.com/desmond-lartey/ghana-open-data-community/issues).
 - Help with the documentation and with translations into Twi, Ewe and Ga.

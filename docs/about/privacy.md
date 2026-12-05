@@ -18,4 +18,4 @@ Earth Engine sign-in happens with Google, in your own account; the portal never 
 
 ## Contact
 
-To see, correct or delete your data, contact us through the [community page](https://github.com/desmond-lartey/ghana-open-data-plugin/issues) (for privacy matters, ask for a private contact rather than posting details).
+To see, correct or delete your data, contact us through the [community page](https://github.com/desmond-lartey/ghana-open-data-community/issues) (for privacy matters, ask for a private contact rather than posting details).

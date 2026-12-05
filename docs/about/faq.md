@@ -25,7 +25,7 @@ No. Files you add are read on your computer.
 Earth Engine needs your own registration and Cloud project; see [Earth Engine](../gis/earth-engine.md).
 
 **I found a mistake.**
-Please tell us on the [community page](https://github.com/desmond-lartey/ghana-open-data-plugin/issues).
+Please tell us on the [community page](https://github.com/desmond-lartey/ghana-open-data-community/issues).
 
 **Where can I ask a question?**
-At the bottom of most pages, under *Questions and comments*. Sign in with a free GitHub account to post; questions are kept in the [community discussions](https://github.com/desmond-lartey/ghana-open-data-plugin/discussions), where the team and other users can answer them.
+At the bottom of most pages, under *Questions and comments*. Sign in with a free GitHub account to post; questions are kept in the [community discussions](https://github.com/desmond-lartey/ghana-open-data-community/discussions), where the team and other users can answer them.

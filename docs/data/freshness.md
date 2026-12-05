@@ -28,4 +28,4 @@ Indicators measured by national surveys and censuses (literacy, poverty, school 
 | UN SDG database | Sustainable Development Goal indicators | Planned |
 | Electoral Commission and civil-society datasets | Election results | Through community sharing |
 
-Know a source that should be here? [Share it](../share/index.md) or tell us on the [community page](https://github.com/desmond-lartey/ghana-open-data-plugin/issues).
+Know a source that should be here? [Share it](../share/index.md) or tell us on the [community page](https://github.com/desmond-lartey/ghana-open-data-community/issues).
