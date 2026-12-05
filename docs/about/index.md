@@ -10,6 +10,12 @@ Ghana Open Data is an independent, open data project for Ghana. It brings togeth
 - **Careful**: community data is reviewed before it is published; personal data is never published.
 - **Accessible**: the portal aims for WCAG 2.2 AA, and every chart has a table alternative.
 
+## How to cite
+
+> Lartey, D. (2026). *Ghana Open Data: An Open-Source Multimodal Data Infrastructure with Automated ETL, In-Browser SQL, and Cloud-Native Analytics* [Computer software]. Zenodo. [https://doi.org/10.5281/zenodo.24791697](https://doi.org/10.5281/zenodo.24791697)
+
+The DOI always resolves to the latest version, archived on Zenodo at every monthly release. Please also credit the producers of the datasets you use: each dataset page gives its credit line and licence. What changed in each release is in the [changelog](changelog.md).
+
 ## Not a government site
 
 Ghana Open Data is not run by the Government of Ghana or the Ghana Statistical Service. For official statistics, the Ghana Statistical Service is the authority.

@@ -14,6 +14,7 @@ Find it, map and analyse</p>
 
 <p align="center">
   <a href="https://www.ghanaopendata.com/usage.html"><img src="https://www.ghanaopendata.com/api/badge?page=plugin" alt="Visitors"></a>
+  <a href="https://doi.org/10.5281/zenodo.24791697"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.24791697.svg" alt="DOI"></a>
 </p>
 
 ![The Ghana Open Data portal](docs/assets/screenshots/portal-home.png)
@@ -39,6 +40,16 @@ This is the public home of **Ghana Open Data**: its documentation, its community
 - **Share a dataset**: use [Share data](https://www.ghanaopendata.com/contribute) on the portal. Approved datasets appear in [`community/datasets/`](community/datasets/) and in the [community catalogue](https://community.ghanaopendata.com/share/catalogue/).
 - **Report a problem or suggest an idea**: [open an issue](https://github.com/desmond-lartey/ghana-open-data-plugin/issues/new/choose).
 - **Improve the documentation**: see [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## How to cite
+
+If you use the portal, its data or its pipelines, please cite:
+
+> Lartey, D. (2026). *Ghana Open Data: An Open-Source Multimodal Data Infrastructure with Automated ETL, In-Browser SQL, and Cloud-Native Analytics* [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.24791697
+
+The DOI always resolves to the latest version; each release has its own DOI too (see [Zenodo](https://doi.org/10.5281/zenodo.24791697)). GitHub's "Cite this repository" button gives the same in BibTeX and APA, from `CITATION.cff`. Please also credit the producers of the datasets you use: each dataset page gives its credit line and licence.
+
+What changed in each release: [RELEASES.md](RELEASES.md).
 
 ## Licences
 

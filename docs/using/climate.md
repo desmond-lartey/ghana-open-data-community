@@ -1,0 +1,43 @@
+# Climate and climate extremes
+
+Two pages of the portal are about Ghana's climate. Both are under **Statistics** in the menu.
+
+## Climate
+
+[Climate](https://www.ghanaopendata.com/climate.html) shows rainfall, temperature, humidity, wind and more for Ghana, each region, the main river basins and each weather station, from station records (GHCN-Daily, GSOD) and gridded datasets (CPC Unified, GPCC, CHIRPS, CRU TS) side by side. Choose daily, monthly or yearly values, compare the sources, and download what you see.
+
+## Climate extremes
+
+[Climate extremes](https://www.ghanaopendata.com/extremes.html) shows the indices of climate extremes computed with [Climpact](https://climpact-sci.org): hot days and warm nights, the hottest day and coldest night, heavy rain and the wettest days, the longest dry and wet spells, heatwaves and drought (SPI, SPEI), and more. They are the indices of the WMO's expert teams (ETCCDI and ET-SCI), so they can be compared with studies elsewhere.
+
+For each index, at each station or for Ghana as a whole, the page shows:
+
+- the index **over time**, with its **trend** per decade (Sen's slope) and whether it is significant (Mann-Kendall test, p < 0.05);
+- a **map** of the trend at every station, and the trends **side by side** with their 95% range;
+- **every station, every year**, as departures from each station's own average;
+- **month by month**, for the indices that have monthly values;
+- **climate stripes**;
+- **all indices** at the place chosen, with their trends;
+- **the station data** behind them: the days with data in each year, what quality control removed, and the breaks homogenisation adjusted.
+
+### How the station records are prepared
+
+The indices are only as good as the daily records behind them, so the records go through the steps climate scientists use before any index is computed:
+
+1. **Records.** Every station in Ghana in [GHCN-Daily](https://www.ncei.noaa.gov/products/land-based-station/global-historical-climatology-network-daily) (NOAA NCEI): daily rainfall, maximum and minimum temperature, all years. Values that failed NOAA's own checks are left out.
+2. **Quality control with Climpact.** Climpact's checks find outliers for the calendar month, values too large, days when the maximum is not above the minimum, the same value repeated, jumps from one day to the next and duplicated dates. Climpact lists these for a person to review; here fixed rules decide, the same for every station: temperature outliers, impossible values, a maximum not above the minimum, runs of six identical temperatures and jumps of 20 °C are removed. Heavy rain is kept, because heavy rain is real.
+3. **Homogenisation with climatol.** A station moved, a new instrument or a new observer can shift a record. [climatol](https://climatol.eu) compares each station with its neighbours (the standard normal homogeneity test) on monthly values, finds such breaks, and applies them to the daily series, as its guide recommends for daily data. Where no station reported on a day, grid points of CPC Unified serve as references. Only days a station actually observed are kept: climatol's infilled values are not used.
+4. **Indices with Climpact.** All of Climpact's indices, yearly and monthly. A year counts when no more than 15 of its days are missing, a month when no more than 3 are. Percentile indices use a 30-year base period, the one with the most data.
+
+Ghana's average is the average of the stations' departures from their own base-period average, with that average added back, in years when at least three stations have a value, so stations joining or leaving do not cause jumps.
+
+### What to keep in mind
+
+- These are the stations whose records reach GHCN-Daily. The Ghana Meteorological Agency's full archive is not published openly, so some regions and years have few stations or none.
+- Some indices are always zero in Ghana's climate (frost days, ice days, nights below 2 °C). They are listed apart.
+- Heatwave indices use Climpact's northern hemisphere season (May to September).
+- The page is refreshed every month; the date is under each chart.
+
+### Citing
+
+Please cite the portal ([About](../about/index.md#how-to-cite)) and the tools and data: GHCN-Daily (Menne et al. 2012), Climpact (climpact-sci.org; the ETCCDI indices, Zhang et al. 2011) and climatol (Guijarro, climatol.eu).
