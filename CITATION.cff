@@ -5,6 +5,7 @@ type: software
 authors:
   - family-names: "Lartey"
     given-names: "Desmond"
+    orcid: "https://orcid.org/0009-0008-8855-6391"
 doi: "10.5281/zenodo.24791697"
 identifiers:
   - type: doi
@@ -17,15 +18,15 @@ repository-code: "https://github.com/desmond-lartey/ghana-open-data-community"
 url: "https://www.ghanaopendata.com"
 license: MIT
 abstract: >-
-  Ghana Open Data is a catalogue and portal for open data about Ghana. It
-  brings together national and international indicators, datasets rescued
-  from the former government open data portal through web archives,
-  partner data registries, river basins and rivers, and climate records from
-  weather stations and gridded datasets. Station records from GHCN-Daily are
-  quality controlled with Climpact, homogenised with climatol and turned into
-  the Climpact indices of climate extremes. Pipelines refresh the data
-  automatically, and every dataset can be charted, mapped, queried with SQL
-  in the browser and downloaded.
+  Ghana Open Data is an open-source data infrastructure that makes data
+  about Ghana findable, usable and citable in one place. Automated pipelines
+  collect, check and refresh data on a schedule; charts, interactive maps, a
+  GIS workspace and SQL run in the browser with nothing to install; data is
+  served in cloud-native open formats; scientific processing uses standard
+  open tools and is reproducible; datasets from discontinued portals are
+  preserved; and community contributions are reviewed before publication.
+  Every dataset carries its licence, provenance and credit, following the
+  FAIR principles.
 keywords:
   - "Ghana"
   - "open data"
