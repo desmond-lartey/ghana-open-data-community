@@ -57,12 +57,22 @@ Zoom in to street level and the footprints themselves appear. In **Layers › Bu
 
 ### 3D
 
-Click **3D** in the map's tool column (under the Layers button) to see the buildings rise to their heights. Drag to move; right-drag, or use two fingers, to tilt and turn; click a building, a place or a district for its details. The tools, the **Layers** panel and the legend stay available in 3D: switch sources, colour modes, the indicator, boundaries, places or the background map and the 3D view follows. **Back to the 2D map**, or the 3D button again, returns to where you were.
+Click **3D** in the map's tool column to tilt the map: the buildings rise to their heights and the ground follows the terrain. Drag to move; right-drag, or use two fingers, to tilt and turn; select a building, a place or a district for its details. The tools, the **Layers** panel and the legend stay available in 3D: switch sources, colour modes, the indicator, boundaries, places or the background map and the 3D map follows. The 3D button again lays the map flat.
+
+Where the site has it switched on, **Layers › 3D › Photorealistic 3D (Google)** adds Google's 3D city models where they exist.
 
 The construction period is an estimate from satellite records of when each place was first built up; its accuracy is about 40 % for buildings before 1980 and over 65 % after. Most buildings in OpenBuildingMap have no known occupancy.
 
 !!! note "Read with care"
     Open map data is uneven: some districts are mapped in more detail than others, and listings of places depend on what partners have collected. A high count can mean more activity, or simply better mapping. The figures are a starting point for analysis, not official statistics.
+
+## About a place
+
+Select the **i** button in the map's tool column, then select any point on the map: a card opens with a photo and a short description of the place from Wikipedia, the places around it, and links to read more on Wikipedia, search for it on Google, or open it in Google Maps or OpenStreetMap. Selecting a single place from the *Places* layer opens its card directly, and a right-click on the map does too. Only the point you chose is sent to Wikipedia, and only when you ask.
+
+## How the map is drawn
+
+On most computers and phones the map is drawn with WebGL (MapLibre GL, with deck.gl for 3D), which keeps zooming smooth with large layers, reads cloud-native files (PMTiles, Cloud Optimized GeoTIFF, 3D Tiles) in place, and shows buildings and terrain in 3D. On a browser without WebGL, in data-saver mode or on a 2G connection, the explorer draws a lighter version of the same map, with the same tools. Add `?engine=svg` to the address to see the lighter version anywhere.
 
 ## Taking the data further
 

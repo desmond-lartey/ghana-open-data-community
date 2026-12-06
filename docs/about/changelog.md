@@ -2,6 +2,8 @@
 
 ## December 2026
 
+- **Map explorer, drawn with WebGL**: the map under the explorer now uses MapLibre GL and deck.gl: smoother zooming, large layers, cloud-native files (PMTiles, Cloud Optimized GeoTIFF, 3D Tiles), and a 3D view of the same map with terrain. The tools, panels and legend are unchanged, and a lighter map remains for browsers without WebGL and slow connections.
+- **About a place**: the **i** tool on the Map explorer opens a card with a photo, a summary and nearby places from Wikipedia, with links to Google and OpenStreetMap.
 - **Climate extremes**: a new page with the Climpact indices of climate extremes (hot days, warm nights, heavy rain, dry spells, heatwaves, drought and more) at Ghana's weather stations and for Ghana as a whole, with the trend of each, a station map, trends side by side, every station every year, month by month, climate stripes, and the data behind them (days with data, what quality control removed, the breaks homogenisation adjusted).
 - **Station records, cleaned the way climate scientists do it**: GHCN-Daily stations are now quality controlled with Climpact and homogenised with climatol before they are shown, on the Climate page too.
 - **How to cite**: the portal has a DOI on Zenodo, with a new version at every monthly release; see [About](index.md).
