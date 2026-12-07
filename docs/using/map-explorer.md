@@ -68,7 +68,7 @@ The construction period is an estimate from satellite records of when each place
 
 ## Finding a place
 
-Type in the search box at the top of the map: regions, districts and capitals appear as you type, then towns, villages, streets and landmarks from OpenStreetMap. Pick one and the map flies there; a district or region is selected, so its figures show, and a landmark opens its card with a photo and links.
+Type in the search box at the top of the map: regions, districts and capitals appear as you type, then towns, villages, streets and landmarks from OpenStreetMap. Pick one and the map flies there; and a district or region is selected, so its figures show. For a photo and the story of a place, use the **i** tool.
 
 ## Layers and basemaps
 
