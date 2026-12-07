@@ -2,6 +2,9 @@
 
 ## December 2026
 
+- **Research data from ZEF (University of Bonn)**: the datasets about Ghana on bonndata (daily climate records, soils, crops, vegetation, surveys, model maps) in the catalogue, with tables and charts, refreshed monthly.
+- **Climate extremes: three more stations**: Sunyani 1974–2006 and Kumasi 1960–2005 (Ghana Meteorological Services Department) and Nyankpala 1970–2010 (CSIR-SARI), shared via ZEF, each as its own station.
+- **Map explorer: search**: find a region, district, town, street or landmark and fly there.
 - **Map explorer, drawn with WebGL**: the map under the explorer now uses MapLibre GL and deck.gl: smoother zooming, large layers, cloud-native files (PMTiles, Cloud Optimized GeoTIFF, 3D Tiles), and a 3D view of the same map with terrain. The tools, panels and legend are unchanged, and a lighter map remains for browsers without WebGL and slow connections.
 - **About a place**: the **i** tool on the Map explorer opens a card with a photo, a summary and nearby places from Wikipedia, with links to Google and OpenStreetMap.
 - **Climate extremes**: a new page with the Climpact indices of climate extremes (hot days, warm nights, heavy rain, dry spells, heatwaves, drought and more) at Ghana's weather stations and for Ghana as a whole, with the trend of each, a station map, trends side by side, every station every year, month by month, climate stripes, and the data behind them (days with data, what quality control removed, the breaks homogenisation adjusted).

@@ -66,6 +66,10 @@ The construction period is an estimate from satellite records of when each place
 !!! note "Read with care"
     Open map data is uneven: some districts are mapped in more detail than others, and listings of places depend on what partners have collected. A high count can mean more activity, or simply better mapping. The figures are a starting point for analysis, not official statistics.
 
+## Finding a place
+
+Type in the search box at the top of the map: regions, districts and capitals appear as you type, then towns, villages, streets and landmarks from OpenStreetMap. Pick one and the map flies there; a district or region is selected, so its figures show, and a landmark opens its card with a photo and links.
+
 ## Layers and basemaps
 
 The **Layers** panel lists only what is on the map: the indicator, the boundaries, and any layer you have added. Each layer can be shown or hidden, and an added layer can be zoomed to, made more transparent or removed. **Add layer** opens the catalogue of everything that can go on the map (places, buildings, rivers and river basins, the maps rescued from data.gov.gh and more), with a search.
