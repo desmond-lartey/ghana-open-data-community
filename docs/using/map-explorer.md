@@ -46,7 +46,7 @@ The same values download with the district table and CSV, and open in the GIS wo
 
 Besides the coloured statistics, the map can show the places themselves: clinics, schools, cafés, shops, hotels, churches and mosques, bus stations and more, from Overture Maps.
 
-- Open **Layers** on the map and tick **Places from Overture**, then choose the groups you want. Choosing a *Places* indicator turns its group on for you.
+- Open **Layers** on the map, select **Add layer** and add **Places**; then choose the groups you want under *Groups and filter*. Choosing a *Places* indicator turns its group on for you.
 - Zoomed out, places are merged into rings. Each ring shows how many places it holds, and its colours show the mix of groups. Click a ring to zoom in.
 - Once the view is about a degree across (roughly one district), each place appears as a coloured point. Hover over it, or tap it on a phone, for its name and type.
 - The filter box under the groups finds places by name or type, for example *school*, *cafe*, *pharmacy* or *hotel*. It applies when you are zoomed in.
@@ -66,16 +66,32 @@ The explorer compares four open sources of building footprints. They are kept ap
 
 Choose an indicator from the *Buildings* groups: counts, footprint area, heights and storeys per district, **OpenStreetMap completeness** (OpenStreetMap buildings for every hundred in the Atlas), the share of buildings **built in each period**, the share that is **residential**, and the mix of **occupancy types**.
 
-Zoom in to street level and the footprints themselves appear. In **Layers › Buildings** you can switch each source on or off and colour them by source, height, construction period, use or occupancy. Hover over a building, or tap it on a phone, for everything its source knows about it. Only the part of the map you are looking at is loaded, and only for the sources switched on, so it stays quick on a phone.
+Add **Building footprints** from **Layers › Add layer**, then zoom in to street level and the footprints themselves appear. Under *Sources and colours* you can switch each source on or off and colour them by source, height, construction period, use or occupancy. Hover over a building, or tap it on a phone, for everything its source knows about it. Only the part of the map you are looking at is loaded, and only for the sources switched on, so it stays quick on a phone.
 
 ### 3D
 
-Click **3D** in the map's tool column (under the Layers button) to see the buildings rise to their heights. Drag to move; right-drag, or use two fingers, to tilt and turn; click a building, a place or a district for its details. The tools, the **Layers** panel and the legend stay available in 3D: switch sources, colour modes, the indicator, boundaries, places or the background map and the 3D view follows. **Back to the 2D map**, or the 3D button again, returns to where you were.
+Click **3D** in the map's tool column to tilt the map: the buildings rise to their heights and the ground follows the terrain. Drag to move; right-drag, or use two fingers, to tilt and turn; select a building, a place or a district for its details. The tools, the **Layers** panel and the legend stay available in 3D: switch sources, colour modes, the indicator, boundaries, places or the background map and the 3D map follows. The 3D button again lays the map flat.
+
+Where the site has it switched on, **Photorealistic 3D (Google)**, under the basemaps in the Layers panel, adds Google's 3D city models where they exist.
 
 The construction period is an estimate from satellite records of when each place was first built up; its accuracy is about 40 % for buildings before 1980 and over 65 % after. Most buildings in OpenBuildingMap have no known occupancy.
 
 !!! note "Read with care"
     Open map data is uneven: some districts are mapped in more detail than others, and listings of places depend on what partners have collected. A high count can mean more activity, or simply better mapping. The figures are a starting point for analysis, not official statistics.
+
+## Layers and basemaps
+
+The **Layers** panel lists only what is on the map: the indicator, the boundaries, and any layer you have added. Each layer can be shown or hidden, and an added layer can be zoomed to, made more transparent or removed. **Add layer** opens the catalogue of everything that can go on the map (places, buildings, rivers and river basins, the maps rescued from data.gov.gh and more), with a search.
+
+Under the layers, choose the basemap: **Light**, **Streets**, **Bright** or **Dark** (vector maps from OpenFreeMap, sharp at every zoom), **Satellite** or **OpenStreetMap**, and whether to show the basemap's labels. The map's own credit line names who drew the basemap; the sources of the data on the map are listed under it.
+
+## About a place
+
+Select the **i** button in the map's tool column, then select any point on the map: a card opens with a photo and a short description of the place from Wikipedia, the places around it, and links to read more on Wikipedia, search for it on Google, or open it in Google Maps or OpenStreetMap. Selecting a single place from the *Places* layer opens its card directly, and a right-click on the map does too. Only the point you chose is sent to Wikipedia, and only when you ask.
+
+## How the map is drawn
+
+On most computers and phones the map is drawn with WebGL (MapLibre GL, with deck.gl for 3D), which keeps zooming smooth with large layers, reads cloud-native files (PMTiles, Cloud Optimized GeoTIFF, 3D Tiles) in place, and shows buildings and terrain in 3D. On a browser without WebGL, in data-saver mode or on a 2G connection, the explorer draws a lighter version of the same map, with the same tools. Add `?engine=svg` to the address to see the lighter version anywhere.
 
 ## Taking the data further
 
