@@ -2,6 +2,12 @@
 
 ## December 2026
 
+- **Collect in the field**: points, lines and areas with your phone's GPS, your own form and photos. Works without signal, syncs to your account, lets a team collect together, imports and exports GeoJSON, KML, GPX, CSV and shapefiles, and opens in the Map explorer. See [Collect in the field](../using/collect.md).
+- **Your own files on the Map explorer**: Layers › Add layer › Your data opens a GeoJSON, KML, GPX, CSV or zipped shapefile from your device, kept in your browser.
+- **Nature around you**: the species recorded around a place (GBIF), and a map of where records are missing. See [Nature around you](../using/nature.md).
+- **Buildings from Colouring Ghana**: buildings described by the public on Colouring Ghana (age, storeys, materials, use), on the Map explorer and per district, each linking to its page there to check or add to it. Open data, ODbL.
+- **Phones**: every page checked at phone size; long links no longer push pages sideways, table headings wrap, the month labels of charts shorten on small screens.
+
 - **Research data from ZEF (University of Bonn)**: the datasets about Ghana on bonndata (daily climate records, soils, crops, vegetation, surveys, model maps) in the catalogue, with tables and charts, refreshed monthly.
 - **Climate extremes: three more stations**: Sunyani 1974–2006 and Kumasi 1960–2005 (Ghana Meteorological Services Department) and Nyankpala 1970–2010 (CSIR-SARI), shared via ZEF, each as its own station.
 - **Map explorer: search**: find a region, district, town, street or landmark and fly there.
