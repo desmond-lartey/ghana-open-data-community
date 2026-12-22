@@ -2,6 +2,7 @@
 
 ## December 2026
 
+- **Carbon and forest carbon**: carbon stored in trees and vegetation (ESA CCI Biomass, 2007 to 2022) and in the top 30 cm of soil (SoilGrids), its change since 2015, and the carbon in forest lost (Hansen Global Forest Change), per district and region on the Map explorer, in tonnes and tonnes per hectare, with GEDI's lidar estimate alongside. *Ghana Data › Carbon by District* in the GIS workspace opens them as coloured maps, and an Earth Engine recipe totals the same for any area you draw (recipe contributed by Mr-Neutr0n).
 - **Collect in the field**: points, lines and areas with your phone's GPS, your own form and photos. Works without signal, syncs to your account, lets a team collect together, imports and exports GeoJSON, KML, GPX, CSV and shapefiles, and opens in the Map explorer. See [Collect in the field](../using/collect.md).
 - **Your own files on the Map explorer**: Layers › Add layer › Your data opens a GeoJSON, KML, GPX, CSV or zipped shapefile from your device, kept in your browser.
 - **Nature around you**: the species recorded around a place (GBIF), and a map of where records are missing. See [Nature around you](../using/nature.md).

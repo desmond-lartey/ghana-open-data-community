@@ -10,6 +10,7 @@ Ghana Open Data republishes open data from its original producers, with their li
 | IMF World Economic Outlook | Recent years and current-year estimates for economic indicators | Live, filling years the World Bank lacks |
 | NASA GIBS | Daily and multi-day satellite imagery | Live map tiles |
 | Google Earth Engine | Land cover, elevation, rainfall, population and more | On request, with your own account |
+| ESA CCI Biomass, Hansen Global Forest Change, ISRIC SoilGrids and GEDI | Carbon in vegetation and soils, and forest loss | Totals per district and region on the Map explorer, computed in Earth Engine |
 | Humanitarian Data Exchange (HDX) | Ghana's datasets from UN agencies and NGOs | Listed live from HDX's catalogue |
 | The community | Data from articles, surveys, reports and maps | Shared and reviewed on the portal |
 

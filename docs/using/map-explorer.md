@@ -8,11 +8,11 @@ The Map explorer shows one indicator at a time across Ghana's **260 districts** 
 
 | Control | What it does |
 |---|---|
-| **Indicator** | What to map, grouped by theme: land and boundaries, elections, settlements, roads, places and land cover |
-| **Measure** | A total, a density (per km²) or, for land cover, the share of the district's area |
+| **Indicator** | What to map, grouped by theme: land and boundaries, elections, settlements, roads, places, land cover, buildings and carbon |
+| **Measure** | A total, a density (per km²), for land cover the share of the district's area, and for carbon tonnes or tonnes per hectare |
 | **Level** | Districts or regions |
 | **Area** | Zoom into one region and compare only its districts |
-| **Release** | For indicators refreshed every month, the month to show |
+| **Release** | For indicators refreshed every month, the month to show (for carbon, the **Year**) |
 
 Hover over a district to see its value; select it for its rank, a trend across releases, a link to its region profile and a button to open it in the GIS workspace.
 
@@ -26,8 +26,27 @@ Hover over a district to see its value; select it for its rank, a trend across r
 | Roads | Road length, by class | Overture Maps (OpenStreetMap and others) |
 | Places | Points of interest: health care, education, shopping, food, lodging and more | Overture Maps (Meta, Microsoft, Foursquare and others) |
 | Land cover | Forest, cropland, grassland, built-up and more, as a share of area | Overture Maps, from ESA WorldCover satellite data |
+| Carbon and forest carbon | Carbon in trees and vegetation, its change since 2015, carbon in forest lost, soil organic carbon (tonnes, tonnes per hectare) | ESA CCI Biomass, Hansen Global Forest Change, SoilGrids (ISRIC), GEDI |
 
 The Overture figures are refreshed every month and earlier months are kept, so you can follow change over time. Each building, road or place is counted in the district that holds the centre of its outline.
+
+### Carbon and forest carbon
+
+The carbon indicators show how much carbon a district or region holds, and how it changes. Choose **Tonnes per hectare** to compare places of different sizes, or **Tonnes of carbon** for the total, and the **Year** to look back.
+
+| Indicator | What it is | Years |
+|---|---|---|
+| Carbon in trees and vegetation (above ground) | Above-ground biomass from ESA's 100 m Biomass CCI maps (v6.0), as carbon | 2007, 2010, 2015 to 2022 |
+| Change in vegetation carbon since 2015 | The year chosen minus 2015; negative where carbon was lost | 2015 to 2022 |
+| Vegetation carbon in forest lost since 2015 | The 2015 vegetation carbon in the forest Hansen's Global Forest Change records as lost from 2016 up to the year chosen | 2016 to 2022 |
+| Soil organic carbon (top 30 cm) | The stock predicted at 250 m by SoilGrids 2.0 (ISRIC) | One prediction |
+| Vegetation carbon density, from space lidar (GEDI) | GEDI's 1 km gridded biomass (2019 to 2023), as carbon per hectare where it has observations: a second, independent estimate | One period |
+
+Biomass is turned into carbon with the IPCC default carbon fraction for tropical forest, 0.47. The totals are computed in Google Earth Engine for each of the 260 districts and added up for the regions.
+
+These are estimates: satellites estimate biomass and soil models predict carbon, they do not weigh every tree or sample every field. Differences between two single years of biomass maps are uncertain, so trust large changes and longer periods most, compare districts with that in mind, and keep the source and year with any figure you publish. The forest-loss figure is a first estimate of the carbon that clearing put at risk, not of the emissions themselves; Global Forest Watch publishes emissions by year and driver.
+
+The values download with **Download CSV**, and **Open in GIS workspace** carries them as a styled layer. In the workspace, *Ghana Data › Carbon by District* opens the same maps. For an area of your own, use the [Earth Engine recipe](../gis/earth-engine.md#recipe-carbon-stock-and-change-for-a-custom-area).
 
 ## Points of interest on the map
 

@@ -11,6 +11,10 @@ The portal reads its figures from the publishers when you look at them, rather t
 
 NASA's imagery is requested for the newest day it has published. Where a satellite stops (MODIS on Terra and Aqua is being wound down in 2026–27), the portal moves to its successor (VIIRS) automatically.
 
+## Carbon
+
+The carbon figures are recomputed when a new year of ESA's biomass maps or a new Hansen Global Forest Change version comes out, about once a year; the Map explorer shows the year of each figure. SoilGrids is a single prediction and does not change between years.
+
 ## Datasets from other portals
 
 Ghana's datasets on the Humanitarian Data Exchange are listed live, newest first, so new uploads by UN agencies and NGOs appear without anyone copying them.
