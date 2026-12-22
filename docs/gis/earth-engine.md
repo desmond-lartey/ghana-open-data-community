@@ -61,7 +61,7 @@ print('Change, ' + yearA + ' to ' + yearB + ' (tonnes)', total(change));
 print('Soil organic carbon, 0-30 cm (tonnes)', total(soil));
 
 // Vegetation carbon (year A) in the forest Hansen records as lost after year A.
-var lossyear = ee.Image('UMD/hansen/global_forest_change_2023_v1_11').select('lossyear');
+var lossyear = ee.Image('UMD/hansen/global_forest_change_2025_v1_13').select('lossyear');
 var lost = lossyear.gt(yearA - 2000).and(lossyear.lte(yearB - 2000));
 print('Vegetation carbon in forest lost, ' + (yearA + 1) + ' to ' + yearB + ' (tonnes)',
       total(carbonA.updateMask(lost)));
