@@ -6,6 +6,18 @@ Two pages of the portal are about Ghana's climate. Both are under **Statistics**
 
 [Climate](https://www.ghanaopendata.com/climate.html) shows rainfall, temperature, humidity, wind and more for Ghana, each region, the main river basins and each weather station, from station records (GHCN-Daily, GSOD) and gridded datasets (CPC Unified, GPCC, CHIRPS, CRU TS) side by side. Choose daily, monthly or yearly values, compare the sources, and download what you see.
 
+### Land surface temperature
+
+Under **Land surface (satellite)**, the page also shows the temperature of the ground surface by day and by night from MODIS (MOD11A2, 1 km, from 2000), for Ghana, each region, **every district** and the river basins at five levels of detail (HydroBASINS levels 4 to 8, from the Volta and its neighbours down to about 380 sub-basins). Choose the **kind of area**, then the district or basin; a small map shows where it is. Choose a district to see, for example, how much hotter Accra's ground gets than a forest district, which months are hottest, and whether it is warming. The charts: values over time (8-day, monthly or yearly), the month-by-year heatmap and the same as hexagons and as bubbles, departures from the usual month, stripes, box plots by month and by year, the shape of each year (violins), every value by year (strip plot), each year through the seasons with a smoothed curve per year, how often values occur through the year (binned scatter) and the values by month as ridges. The new views work for the other climate variables too.
+
+Keep in mind:
+
+- It is the temperature of the **surface** (soil, roofs, roads, canopy), not of the air. Bare ground and roofs run far hotter by day than a thermometer in the shade.
+- The satellite sees the ground only when there is no cloud. An 8-day value counts when at least half of the area was clear; a month averages each pixel's clear views first. Rainy-season months have fewer clear days and lean warm.
+- Districts smaller than a few square kilometres cover only a few 1 km pixels.
+
+For a map of the same data over any dates, use the *Land surface temperature (MODIS)* layer on the [Earth Engine](https://www.ghanaopendata.com/earth-engine.html) page. The approach follows Mykola Kozyr's open-source *Land Surface Temperature - River Basins* app.
+
 ## Climate extremes
 
 [Climate extremes](https://www.ghanaopendata.com/extremes.html) shows the indices of climate extremes computed with [Climpact](https://climpact-sci.org): hot days and warm nights, the hottest day and coldest night, heavy rain and the wettest days, the longest dry and wet spells, heatwaves and drought (SPI, SPEI), and more. They are the indices of the WMO's expert teams (ETCCDI and ET-SCI), so they can be compared with studies elsewhere.

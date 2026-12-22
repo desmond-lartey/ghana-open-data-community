@@ -2,11 +2,11 @@
 
 ## December 2026
 
+- **Land surface temperature**: day and night ground temperature from MODIS (1 km, from 2000) on the Climate page for Ghana, each region, every district and river basins at HydroBASINS levels 4 to 8 (about 530 basins), with violins, strip plots, a smoothed curve for each year, hexagons, bubbles, a binned scatter, the month-by-year heatmap, ridges, stripes and trends, and as a map layer for any dates on the Earth Engine page. See [Climate](../using/climate.md#land-surface-temperature).
 - **Carbon and forest carbon**: carbon stored in trees and vegetation (ESA CCI Biomass, 2007 to 2022) and in the top 30 cm of soil (SoilGrids), its change since 2015, and the carbon in forest lost (Hansen Global Forest Change), per district and region on the Map explorer, in tonnes and tonnes per hectare, with GEDI's lidar estimate alongside. *Ghana Data › Carbon by District* in the GIS workspace opens them as coloured maps, and an Earth Engine recipe totals the same for any area you draw (recipe contributed by Mr-Neutr0n).
 - **Collect in the field**: points, lines and areas with your phone's GPS, your own form and photos. Works without signal, syncs to your account, lets a team collect together, imports and exports GeoJSON, KML, GPX, CSV and shapefiles, and opens in the Map explorer. See [Collect in the field](../using/collect.md).
 - **Your own files on the Map explorer**: Layers › Add layer › Your data opens a GeoJSON, KML, GPX, CSV or zipped shapefile from your device, kept in your browser.
 - **Nature around you**: the species recorded around a place (GBIF), and a map of where records are missing. See [Nature around you](../using/nature.md).
-- **Buildings from Colouring Ghana**: buildings described by the public on Colouring Ghana (age, storeys, materials, use), on the Map explorer and per district, each linking to its page there to check or add to it. Open data, ODbL.
 - **Phones**: every page checked at phone size; long links no longer push pages sideways, table headings wrap, the month labels of charts shorten on small screens.
 
 - **Research data from ZEF (University of Bonn)**: the datasets about Ghana on bonndata (daily climate records, soils, crops, vegetation, surveys, model maps) in the catalogue, with tables and charts, refreshed monthly.
