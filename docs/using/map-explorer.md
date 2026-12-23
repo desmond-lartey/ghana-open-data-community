@@ -92,7 +92,7 @@ Add **Building footprints** from **Layers › Add layer**, then zoom in to stree
 
 Click **3D** in the map's tool column to tilt the map: the buildings rise to their heights and the ground follows the terrain. Drag to move; right-drag, or use two fingers, to tilt and turn; select a building, a place or a district for its details. The tools, the **Layers** panel and the legend stay available in 3D: switch sources, colour modes, the indicator, boundaries, places or the background map and the 3D map follows. The 3D button again lays the map flat.
 
-Where the site has it switched on, **Photorealistic 3D (Google)**, under the basemaps in the Layers panel, adds Google's 3D city models where they exist.
+**Photorealistic 3D (Google)**, under the basemaps in the Layers panel, adds Google's 3D city models where they exist. It runs on your own Google Maps Platform key with the Map Tiles API switched on: paste it once and it stays in your browser, sent only to Google, which bills your project after its free monthly allowance. Each time you switch it on counts as one session of up to three hours; switching it off and on again in the same visit reuses it. Outside the cities Google has modelled, you see flat imagery.
 
 The construction period is an estimate from satellite records of when each place was first built up; its accuracy is about 40 % for buildings before 1980 and over 65 % after. Most buildings in OpenBuildingMap have no known occupancy.
 
