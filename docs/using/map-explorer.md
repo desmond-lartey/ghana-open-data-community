@@ -48,6 +48,20 @@ These are estimates: satellites estimate biomass and soil models predict carbon,
 
 The values download with **Download CSV**, and **Open in GIS workspace** carries them as a styled layer. In the workspace, *Ghana Data › Carbon by District* opens the same maps. For an area of your own, use the [Earth Engine recipe](../gis/earth-engine.md#recipe-carbon-stock-and-change-for-a-custom-area).
 
+### Water points (WASH)
+
+Water points that ministries, NGOs and projects have shared through the [Water Point Data Exchange](https://www.waterpointdata.org/) (WPdx): boreholes, handpumps, standpipes, wells and small piped schemes, mapped by the Community Water and Sanitation Agency, Catholic Relief Services, Water4 and others. The portal reads every Ghana record each month, keeps the latest report of each point, and counts them per district and region.
+
+| Indicator | What it is |
+|---|---|
+| Water points recorded | Points per district (or per km²); the points themselves are drawn on the map |
+| Water points without water on the last visit | Points recorded as dry, broken or abandoned on their last visit |
+| Water points with water on the last visit (%) | Of the points with a recorded status (at least 5) |
+| Average year the water points were installed | Older networks need more repair |
+| Water points reported in the past 5 years (%) | How fresh the records are |
+
+Read these with care: a district holds only what organisations chose to share, so a low count can mean few records rather than few water points, and for many points the last visit was years ago. The full layer is on its [dataset page](https://www.ghanaopendata.com/dataset?id=wash-wpdx-water-points), where it downloads as GeoJSON.
+
 ## Points of interest on the map
 
 Besides the coloured statistics, the map can show the places themselves: clinics, schools, cafés, shops, hotels, churches and mosques, bus stations and more, from Overture Maps.
