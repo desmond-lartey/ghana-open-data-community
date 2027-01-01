@@ -20,7 +20,7 @@ The Earth Engine connector draws Google Earth Engine datasets over Ghana with **
 
 ## Datasets ready to draw
 
-Cloud-free Sentinel-2, ESA WorldCover land cover, Dynamic World land use, Copernicus elevation, CHIRPS rainfall, Hansen forest loss, JRC surface water, WorldPop population, GHSL built-up surface, VIIRS night lights, MODIS burned area, Landsat surface temperature, HydroSHEDS river basins and urban boundaries. Any other Earth Engine asset can be drawn by its id.
+Cloud-free Sentinel-2, ESA WorldCover land cover, Dynamic World land use, Copernicus elevation, CHIRPS rainfall, Hansen forest loss, ESA CCI above-ground biomass, GEDI above-ground biomass, SoilGrids soil organic carbon, JRC surface water, WorldPop population, GHSL built-up surface, VIIRS night lights, MODIS burned area, Landsat surface temperature, HydroSHEDS river basins and urban boundaries. Any other Earth Engine asset can be drawn by its id.
 
 ## Pictures and values
 
