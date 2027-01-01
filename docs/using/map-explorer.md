@@ -8,11 +8,11 @@ The Map explorer shows one indicator at a time across Ghana's **260 districts** 
 
 | Control | What it does |
 |---|---|
-| **Indicator** | What to map, grouped by theme: land and boundaries, elections, settlements, roads, places, land cover and carbon |
-| **Measure** | A total, a density (per km² or, for carbon, per hectare) or, for land cover, the share of the district's area |
+| **Indicator** | What to map, grouped by theme: land and boundaries, elections, settlements, roads, places, land cover, buildings and carbon |
+| **Measure** | A total, a density (per km²), for land cover the share of the district's area, and for carbon tonnes or tonnes per hectare |
 | **Level** | Districts or regions |
 | **Area** | Zoom into one region and compare only its districts |
-| **Release** | For indicators refreshed every month, the month to show |
+| **Release** | For indicators refreshed every month, the month to show (for carbon, the **Year**) |
 
 Hover over a district to see its value; select it for its rank, a trend across releases, a link to its region profile and a button to open it in the GIS workspace.
 
@@ -26,21 +26,41 @@ Hover over a district to see its value; select it for its rank, a trend across r
 | Roads | Road length, by class | Overture Maps (OpenStreetMap and others) |
 | Places | Points of interest: health care, education, shopping, food, lodging and more | Overture Maps (Meta, Microsoft, Foursquare and others) |
 | Land cover | Forest, cropland, grassland, built-up and more, as a share of area | Overture Maps, from ESA WorldCover satellite data |
-| Carbon | Carbon stored in vegetation and soils, and its change: above-ground biomass carbon and soil organic carbon (tonnes, tonnes per hectare) | ESA CCI Biomass, NASA GEDI, SoilGrids (ISRIC); forest change from Hansen Global Forest Change and Global Forest Watch |
+| Carbon and forest carbon | Carbon in trees and vegetation, its change since 2015, carbon in forest lost, soil organic carbon (tonnes, tonnes per hectare) | ESA CCI Biomass, Hansen Global Forest Change, SoilGrids (ISRIC), GEDI |
 
 The Overture figures are refreshed every month and earlier months are kept, so you can follow change over time. Each building, road or place is counted in the district that holds the centre of its outline.
 
 ### Carbon and forest carbon
 
-Carbon indicators show both the **stock** held in a district or region and its **change** over time:
+The carbon indicators show how much carbon a district or region holds, and how it changes. Choose **Tonnes per hectare** to compare places of different sizes, or **Tonnes of carbon** for the total, and the **Year** to look back.
 
-- **Above-ground biomass carbon** estimates the carbon in trees and shrubs from ESA CCI Biomass and NASA GEDI, at 100 m and 1 km resolution. The explorer shows it in **tonnes per hectare** and as the district or region **total in tonnes**.
-- **Soil organic carbon** is the stock in the top 30 cm of soil from SoilGrids (ISRIC), also in tonnes per hectare and tonnes.
-- **Change** compares biomass between CCI years, and counts the carbon in areas of forest loss from Hansen Global Forest Change. Global Forest Watch's forest carbon fluxes show the emissions that follow.
+| Indicator | What it is | Years |
+|---|---|---|
+| Carbon in trees and vegetation (above ground) | Above-ground biomass from ESA's 100 m Biomass CCI maps (v6.0), as carbon | 2007, 2010, 2015 to 2022 |
+| Change in vegetation carbon since 2015 | The year chosen minus 2015; negative where carbon was lost | 2015 to 2022 |
+| Vegetation carbon in forest lost since 2015 | The 2015 vegetation carbon in the forest Hansen's Global Forest Change records as lost from 2016 up to the year chosen | 2016 to 2022 |
+| Soil organic carbon (top 30 cm) | The stock predicted at 250 m by SoilGrids 2.0 (ISRIC) | One prediction |
+| Vegetation carbon density, from space lidar (GEDI) | GEDI's 1 km gridded biomass (2019 to 2023), as carbon per hectare where it has observations: a second, independent estimate | One period |
 
-Biomass is converted to carbon with a stated carbon fraction, and the soil depth and source year are shown with each figure. Satellites estimate biomass and soil models predict carbon, not measure every tree and soil sample, so treat the figures as estimates: compare districts with their uncertainty in mind, and keep the source and year with any number you publish.
+Biomass is turned into carbon with the IPCC default carbon fraction for tropical forest, 0.47. The totals are computed in Google Earth Engine for each of the 260 districts and added up for the regions.
 
-The same values download with the district table and CSV, and open in the GIS workspace with every other indicator. For your own area, the [Earth Engine recipe](../gis/earth-engine.md#recipe-carbon-stock-and-change-for-a-custom-area) totals above-ground and soil carbon and estimates change.
+These are estimates: satellites estimate biomass and soil models predict carbon, they do not weigh every tree or sample every field. Differences between two single years of biomass maps are uncertain, so trust large changes and longer periods most, compare districts with that in mind, and keep the source and year with any figure you publish. The forest-loss figure is a first estimate of the carbon that clearing put at risk, not of the emissions themselves; Global Forest Watch publishes emissions by year and driver.
+
+The values download with **Download CSV**, and **Open in GIS workspace** carries them as a styled layer. In the workspace, *Ghana Data › Carbon by District* opens the same maps. For an area of your own, use the [Earth Engine recipe](../gis/earth-engine.md#recipe-carbon-stock-and-change-for-a-custom-area).
+
+### Water points (WASH)
+
+Water points that ministries, NGOs and projects have shared through the [Water Point Data Exchange](https://www.waterpointdata.org/) (WPdx): boreholes, handpumps, standpipes, wells and small piped schemes, mapped by the Community Water and Sanitation Agency, Catholic Relief Services, Water4 and others. The portal reads every Ghana record each month, keeps the latest report of each point, and counts them per district and region.
+
+| Indicator | What it is |
+|---|---|
+| Water points recorded | Points per district (or per km²); the points themselves are drawn on the map |
+| Water points without water on the last visit | Points recorded as dry, broken or abandoned on their last visit |
+| Water points with water on the last visit (%) | Of the points with a recorded status (at least 5) |
+| Average year the water points were installed | Older networks need more repair |
+| Water points reported in the past 5 years (%) | How fresh the records are |
+
+Read these with care: a district holds only what organisations chose to share, so a low count can mean few records rather than few water points, and for many points the last visit was years ago. The full layer is on its [dataset page](https://www.ghanaopendata.com/dataset?id=wash-wpdx-water-points), where it downloads as GeoJSON.
 
 ## Points of interest on the map
 
@@ -72,12 +92,16 @@ Add **Building footprints** from **Layers › Add layer**, then zoom in to stree
 
 Click **3D** in the map's tool column to tilt the map: the buildings rise to their heights and the ground follows the terrain. Drag to move; right-drag, or use two fingers, to tilt and turn; select a building, a place or a district for its details. The tools, the **Layers** panel and the legend stay available in 3D: switch sources, colour modes, the indicator, boundaries, places or the background map and the 3D map follows. The 3D button again lays the map flat.
 
-Where the site has it switched on, **Photorealistic 3D (Google)**, under the basemaps in the Layers panel, adds Google's 3D city models where they exist.
+**Photorealistic 3D (Google)**, under the basemaps in the Layers panel, adds Google's 3D city models where they exist. It runs on your own Google Maps Platform key with the Map Tiles API switched on: paste it once and it stays in your browser, sent only to Google, which bills your project after its free monthly allowance. Each time you switch it on counts as one session of up to three hours; switching it off and on again in the same visit reuses it. Outside the cities Google has modelled, you see flat imagery.
 
 The construction period is an estimate from satellite records of when each place was first built up; its accuracy is about 40 % for buildings before 1980 and over 65 % after. Most buildings in OpenBuildingMap have no known occupancy.
 
 !!! note "Read with care"
     Open map data is uneven: some districts are mapped in more detail than others, and listings of places depend on what partners have collected. A high count can mean more activity, or simply better mapping. The figures are a starting point for analysis, not official statistics.
+
+## Finding a place
+
+Type in the search box at the top of the map: regions, districts and capitals appear as you type, then towns, villages, streets and landmarks from OpenStreetMap. Pick one and the map flies there; and a district or region is selected, so its figures show. For a photo and the story of a place, use the **i** tool.
 
 ## Layers and basemaps
 

@@ -28,52 +28,52 @@ The map layer is a picture, made for looking. To analyse the numbers behind it (
 
 ## Recipe: carbon stock and change for a custom area
 
-Use this recipe in the [Earth Engine Code Editor](https://code.earthengine.google.com) to total above-ground biomass carbon and soil organic carbon for any area you draw, and to see how the biomass carbon changed between two CCI years. It uses the same sources as the Map explorer's carbon indicators, so you can check a district or region or choose a different area.
+The Map explorer's carbon indicators are computed per district. For any other area (a forest reserve, a catchment, a farm), paste this into the [Earth Engine Code Editor](https://code.earthengine.google.com): it totals the carbon in vegetation and soil, the change in vegetation carbon between two years, and the carbon in forest lost, with the same sources and carbon fraction as the explorer.
 
 ```js
-// Draw an area in the Code Editor and import it as a geometry called aoi.
-var aoi = geometry;                       // e.g. a district polygon
+// Draw an area in the Code Editor; it is imported as a geometry called "geometry".
+var aoi = geometry;
 var yearA = 2015;
-var yearB = 2022;
-var carbonFraction = 0.5;                 // IPCC default for biomass
+var yearB = 2022;            // CCI Biomass years: 2007, 2010, 2015 to 2022
+var carbonFraction = 0.47;   // IPCC 2006 default, tropical forest
 
-// Above-ground biomass for a CCI year (Mg/ha, which is tonnes/ha).
-var agb = function (year) {
-  return ee.Image('ESA/CCI/Above_Ground_Biomass/V6_0/' + year).select('agb');
+// Above-ground biomass for a CCI year (Mg/ha, the same as tonnes/ha), as carbon.
+var carbon = function (year) {
+  return ee.Image('ESA/CCI/Above_Ground_Biomass/V6_0/' + year).select('agb')
+    .multiply(carbonFraction);
 };
-var carbonA = agb(yearA).multiply(carbonFraction);
-var carbonB = agb(yearB).multiply(carbonFraction);
+var carbonA = carbon(yearA);
+var carbonB = carbon(yearB);
 var change = carbonB.subtract(carbonA);   // tonnes/ha; negative means loss
 
-// Soil organic carbon stock to 30 cm (tonnes/ha) from SoilGrids.
-var soil = ee.Image('projects/soilgrids-isric/ocs_mean')
-  .select('ocs_0-30cm_mean');
+// Soil organic carbon stock, 0 to 30 cm (tonnes/ha), SoilGrids 2.0.
+var soil = ee.Image('projects/soilgrids-isric/ocs_mean').select('ocs_0-30cm_mean');
 
-// Total tonnes in the area: tonnes/ha x m2 / 10,000 m2 per hectare.
+// Total tonnes in the area: tonnes/ha x pixel area in hectares, summed.
 var total = function (image) {
   return image.multiply(ee.Image.pixelArea()).divide(10000)
     .reduceRegion({ reducer: ee.Reducer.sum(), geometry: aoi, scale: 100,
                     maxPixels: 1e13, bestEffort: true });
 };
-print('Above-ground carbon, ' + yearA + ' (tonnes)', total(carbonA));
-print('Above-ground carbon, ' + yearB + ' (tonnes)', total(carbonB));
-print('Above-ground carbon change, ' + yearA + '-' + yearB + ' (tonnes)', total(change));
+print('Vegetation carbon, ' + yearA + ' (tonnes)', total(carbonA));
+print('Vegetation carbon, ' + yearB + ' (tonnes)', total(carbonB));
+print('Change, ' + yearA + ' to ' + yearB + ' (tonnes)', total(change));
 print('Soil organic carbon, 0-30 cm (tonnes)', total(soil));
 
-// Carbon in forest lost between the two years (Hansen).
-var lossyear = ee.Image('UMD/hansen/global_forest_change_2023_v1_11').select('lossyear');
-var lost = lossyear.gte(yearA - 2000).and(lossyear.lte(yearB - 2000));
-print('Above-ground carbon in forest lost, ' + yearA + '-' + yearB + ' (tonnes)',
+// Vegetation carbon (year A) in the forest Hansen records as lost after year A.
+var lossyear = ee.Image('UMD/hansen/global_forest_change_2025_v1_13').select('lossyear');
+var lost = lossyear.gt(yearA - 2000).and(lossyear.lte(yearB - 2000));
+print('Vegetation carbon in forest lost, ' + (yearA + 1) + ' to ' + yearB + ' (tonnes)',
       total(carbonA.updateMask(lost)));
 
-Map.centerObject(aoi, 8);
-Map.addLayer(carbonB, { min: 0, max: 150, palette: ['white', 'green'] },
-             'Biomass carbon ' + yearB + ' (t/ha)');
-Map.addLayer(change, { min: -50, max: 50, palette: ['red', 'white', 'green'] },
-             'Biomass carbon change (t/ha)');
+Map.centerObject(aoi, 10);
+Map.addLayer(carbonB, { min: 0, max: 100, palette: ['white', 'green'] },
+             'Vegetation carbon ' + yearB + ' (t/ha)');
+Map.addLayer(change, { min: -30, max: 30, palette: ['red', 'white', 'green'] },
+             'Change in vegetation carbon (t/ha)');
 ```
 
-CCI Biomass has years 2007, 2010 and 2015 to 2022; use one of those. For GEDI's 1 km observations, use `ee.Image('LARSE/GEDI/GEDI04_B_002').select('MU')` as the biomass layer; its mean above-ground biomass density is also in Mg/ha. SoilGrids is a single prediction, so it gives the soil stock but not change over time. The forest-loss line is a first estimate: it applies the year-A biomass density to Hansen's loss mask. Global Forest Watch's forest carbon fluxes give emissions by driver and year, and the data catalogue gives each source's licence and citation.
+For a second estimate of vegetation carbon, use GEDI's 1 km gridded biomass, `ee.Image('LARSE/GEDI/GEDI04_B_002').select('MU')` (Mg/ha, 2019 to 2023), in place of a CCI year. SoilGrids is one prediction, so it gives the soil stock but not its change. The forest-loss line applies the year-A carbon density to Hansen's loss pixels: a first estimate of the carbon clearing put at risk. Year-to-year differences of biomass maps are uncertain; longer periods and larger areas are more reliable. Recipe contributed by Mr-Neutr0n.
 
 !!! warning "Tiles expire"
     Earth Engine keeps a drawn layer's tiles for a limited time, usually some hours. Draw it again for a fresh layer, or download the values to keep them.
